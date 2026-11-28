@@ -84,5 +84,16 @@
     "source": "https://www.w1942.oy.com.tw/book-2.html",
     "editorialNote": "分類為改版編排建議；說明取自現有公開案例，尚未新增年份、成效或未核實工作範圍。",
     "originalImage": "assets/case-2-1.jpg"
+  },
+  {
+    "id": 900,
+    "title": "Kaohsiung Arena · From play to action",
+    "category": "miceAI · Field pilot",
+    "description": "At a two-day market pilot at Kaohsiung Arena, visitors joined a phone-browser pickleball game through a QR code. The experience connected play, registration and an ice cream offer with an online purchase link. This existing miceAI-series pilot illustrates the participation-to-action journey behind miceAI PLAY; it is not presented as a deployment of every feature in the current product.",
+    "image": "miceai-field-pilot.jpg",
+    "gallery": [
+      "miceai-field-pilot.jpg"
+    ],
+    "video": ""
   }
 ]
