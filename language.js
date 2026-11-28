@@ -1,5 +1,5 @@
 (async()=>{
-const dictionaries=await fetch('./translations.json?v=products-12').then(r=>{if(!r.ok)throw Error('Translations unavailable');return r.json()});
+const dictionaries=await fetch('./translations.json?v=product-icons-14').then(r=>{if(!r.ok)throw Error('Translations unavailable');return r.json()});
 const allowed=['zh-TW','en','ar'];let lang='en';try{lang=new URLSearchParams(location.search).get('lang')||lang}catch{}if(!allowed.includes(lang))lang='en';
 const t=(key)=>dictionaries[lang]?.[key]??key;
 window.siteI18n={t,get lang(){return lang}};
